@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Control A. Web 2010-2011 Taules</title>
+  <style>
+    body {
+      font-family: "Times New Roman", Times, serif;
+      margin: 20px;
+    }
+
+    h1 {
+      margin-bottom: 10px;
+    }
+
+    ol {
+      margin-top: 0;
+      margin-bottom: 20px;
+    }
+
+    a {
+      color: #3b28cc;
+    }
+
+    .titol-taula {
+      text-align: center;
+      font-size: 1.1rem;
+      margin-bottom: 6px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      border: 2px solid #999;
+    }
+
+    td {
+      border: 1.5px solid #ffffff;
+      padding: 6px 8px;
+      color: #000000;
+      font-size: 0.95rem;
+    }
+
+    /* Columna izquierda superior */
+    .formulari {
+      background-color: #0000ff;
+      text-align: center;
+      vertical-align: top;
+      width: 38%;
+      height: 210px;
+    }
+
+    /* Filas superiores derechas */
+    .estils-lletres {
+      background-color: #ff0000;
+      text-align: left;
+      vertical-align: middle;
+      height: 45px;
+    }
+
+    .tipus-enllacos {
+      background-color: #808080;
+      text-align: right;
+      vertical-align: middle;
+      height: 45px;
+    }
+
+    /* Zona central derecha */
+    .llistes-ordenades {
+      background-color: #ff0066;
+      text-align: left;
+      vertical-align: top;
+      width: 29%;
+      height: 120px;
+    }
+
+    .llistes-desordenades {
+      background-color: #00ff33;
+      text-align: right;
+      vertical-align: bottom;
+      width: 33%;
+      height: 120px;
+    }
+
+    /* Zona inferior */
+    .altra-taula {
+      background-color: #ffff00;
+      text-align: center;
+      vertical-align: top;
+      height: 185px;
+    }
+
+    .imatge {
+      background-color: #4d00ff;
+      text-align: center;
+      vertical-align: middle;
+      height: 115px;
+    }
+
+    .codi-font {
+      background-color: #b0c4de;
+      text-align: center;
+      vertical-align: middle;
+      height: 28px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Menú</h1>
+
+  <ol>
+    <li><a href="#taula-a">Taula A. Estructura</a></li>
+    <li><a href="#taula-b">Taula B. Resultat</a></li>
+    <li><a href="#objecte-insertat">Objecte Insertat</a></li>
+  </ol>
+
+  <div id="taula-a" class="titol-taula">Taula A. Estructura</div>
+
+  <table>
+    <tr>
+      <td rowspan="3" class="formulari">Aquí va el formulari</td>
+      <td colspan="2" class="estils-lletres">Aquí provar alguns estils de lletres</td>
+    </tr>
+    <tr>
+      <td colspan="2" class="tipus-enllacos">Aquí provar tots els tipus d'enllaços</td>
+    </tr>
+    <tr>
+      <td class="llistes-ordenades">Exemple de llistes ordenades</td>
+      <td class="llistes-desordenades">Exemple de llistes desordenades</td>
+    </tr>
+    <tr>
+      <td rowspan="2" class="altra-taula">Inserirem un altre taula</td>
+      <td colspan="2" class="imatge">Inserirem una imatge</td>
+    </tr>
+    <tr>
+      <td colspan="2" class="imatge" style="display:none;"></td>
+    </tr>
+  </table>
+
+  <!-- Barra inferior a ancho completo -->
+  <table style="border-top: none;">
+    <tr>
+      <td colspan="3" class="codi-font">Aquí hi anirà el codi font</td>
+    </tr>
+  </table>
+
+</body>
+</html>

@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Control A. Web 2010-2011 Taules - Taula B. Resultat</title>
+  <style>
+    body {
+      font-family: "Times New Roman", Times, serif;
+      margin: 20px;
+    }
+
+    .titol-taula {
+      text-align: center;
+      font-size: 1.15rem;
+      margin-bottom: 6px;
+    }
+
+    table.estructura {
+      width: 100%;
+      border-collapse: collapse;
+      border: 2px solid #888;
+    }
+
+    table.estructura > tbody > tr > td {
+      border: 1.5px solid #ffffff;
+      padding: 8px;
+      color: #000000;
+      vertical-align: top;
+    }
+
+    /* 1. Formulari (azul) */
+    .formulari {
+      background-color: #0000ff;
+      width: 28%;
+      text-align: center;
+    }
+
+    .formulari h3 {
+      margin: 0 0 12px 0;
+      font-size: 1.15rem;
+    }
+
+    .camp-form {
+      margin-bottom: 8px;
+      text-align: left;
+      padding-left: 14px;
+      font-size: 0.92rem;
+    }
+
+    .camp-form label.etiqueta {
+      display: inline-block;
+      width: 75px;
+      text-align: right;
+      margin-right: 4px;
+      vertical-align: top;
+    }
+
+    .camp-form textarea {
+      width: 95px;
+      height: 45px;
+      vertical-align: top;
+    }
+
+    .botons-form {
+      text-align: center;
+      margin-top: 10px;
+    }
+
+    /* 2. Estils de lletres (rojo) */
+    .estils-lletres {
+      background-color: #ff0000;
+      text-align: left;
+    }
+
+    .estils-lletres h3 {
+      margin: 0 0 10px 0;
+      font-size: 1.15rem;
+    }
+
+    .destacada {
+      font-style: italic;
+      font-size: 1.05rem;
+    }
+
+    .remarcada {
+      background-color: #ffff00;
+      padding: 0 2px;
+    }
+
+    /* 3. Tipus d'enllaços (gris) */
+    .tipus-enllacos {
+      background-color: #808080;
+      text-align: right;
+      vertical-align: middle !important;
+    }
+
+    .tipus-enllacos h3 {
+      margin: 0 0 10px 0;
+      font-size: 1.15rem;
+    }
+
+    .tipus-enllacos a {
+      color: #0000ee;
+      font-size: 0.95rem;
+    }
+
+    /* 4. Llistes ordenades (rosa) y desordenades (verde) */
+    .llistes-ordenades {
+      background-color: #ff0066;
+      width: 34%;
+      text-align: left;
+    }
+
+    .llistes-ordenades h3,
+    .llistes-desordenades h3 {
+      margin: 0 0 10px 0;
+      font-size: 1.1rem;
+    }
+
+    .llistes-ordenades h3 {
+      text-align: left;
+    }
+
+    .llistes-desordenades {
+      background-color: #00ff33;
+      width: 38%;
+      text-align: left;
+    }
+
+    .llistes-desordenades h3 {
+      text-align: center;
+    }
+
+    ol, ul {
+      margin: 6px 0 0 22px;
+      padding: 0;
+      font-size: 0.95rem;
+    }
+
+    /* 5. Altra taula / Taula Prova (amarillo) */
+    .altra-taula {
+      background-color: #ffff00;
+      text-align: center;
+    }
+
+    .altra-taula h3 {
+      margin: 0 0 14px 0;
+      font-size: 1.1rem;
+    }
+
+    .subtitol-prova {
+      font-size: 0.95rem;
+      margin-bottom: 6px;
+    }
+
+    table.prova {
+      margin: 0 auto;
+      border-collapse: collapse;
+      background-color: #ffff00;
+    }
+
+    table.prova td {
+      border: 1.5px solid #000000;
+      padding: 4px 7px;
+      font-size: 0.95rem;
+      text-align: center;
+      vertical-align: middle;
+    }
+
+    /* 6. Imatge (morado) */
+    .imatge {
+      background-color: #4d00ff;
+      text-align: center;
+      vertical-align: middle !important;
+    }
+
+    .imatge h3 {
+      margin: 0 0 10px 0;
+      font-size: 1.15rem;
+    }
+
+    .imatge img {
+      max-width: 240px;
+      height: auto;
+      border: 1px solid #222;
+      background-color: #1e1e1e;
+    }
+
+    /* 7. Codi font (gris azulado) */
+    .codi-font {
+      background-color: #b0c4de;
+      text-align: center;
+      vertical-align: middle !important;
+    }
+
+    .codi-font h3 {
+      margin: 0 0 6px 0;
+      font-size: 1.1rem;
+    }
+
+    .codi-font code {
+      font-family: "Courier New", Courier, monospace;
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="titol-taula">Taula B. Resultat</div>
+
+  <table class="estructura">
+    <tbody>
+      <!-- Fila 1: Formulari (rowspan="2") + Estils de lletres + Tipus d'enllaços -->
+      <tr>
+        <td rowspan="2" class="formulari">
+          <h3>Formulari</h3>
+          <form name="f1" onsubmit="return comprovar();">
+            <div class="camp-form">
+              <label class="etiqueta" for="nom">Nom:</label>
+              <input type="text" id="nom" name="nom" size="12">
+            </div>
+            <div class="camp-form">
+              <label class="etiqueta" for="p">P:</label>
+              <input type="text" id="p" name="p" size="12">
+            </div>
+            <div class="camp-form">
+              <label class="etiqueta" for="sqr">SQR:</label>
+              <textarea id="sqr" name="sqr"></textarea>
+            </div>
+            <div class="camp-form">
+              <span>Professió:</span>
+              <input type="checkbox" id="estudiant" name="professio" value="estudiant" checked>
+              <label for="estudiant">Estudiant</label>
+              <input type="checkbox" id="treball" name="professio" value="treball">
+              <label for="treball">Treball</label>
+            </div>
+            <div class="camp-form">
+              <span>Estat Civil:</span>
+              <input type="radio" id="si" name="estat_civil" value="si">
+              <label for="si">Si</label>
+              <input type="radio" id="no" name="estat_civil" value="no" checked>
+              <label for="no">No</label>
+            </div>
+            <div class="camp-form">
+              <label for="edat">Edat:</label>
+              <select id="edat" name="edat">
+                <option value="16-20" selected>Entre 16 i 20</option>
+                <option value="21-30">Entre 21 i 30</option>
+                <option value="31+">Més de 30</option>
+              </select>
+            </div>
+            <div class="botons-form">
+              <input type="submit" value="Enviar">
+              <input type="reset" value="Borrar">
+            </div>
+          </form>
+        </td>
+
+        <td colspan="2" class="estils-lletres">
+          <h3>Aquí provar tots els estils de lletres</h3>
+          <p style="margin: 0;">
+            <strong>Negreta</strong>
+            <em>Itàlica</em>
+            <u>marcada</u>
+            <span class="destacada">Destacada</span>
+            “Entre comes”
+            <small>Lletra petita</small>
+            <strong class="remarcada">Remarcada</strong>
+            log<sub>e</sub> = 1; m<sup>2</sup>
+          </p>
+        </td>
+      </tr>
+
+      <!-- Fila 2: Tipus d'enllaços -->
+      <tr>
+        <td colspan="2" class="tipus-enllacos">
+          <h3>Aquí provar tots els tipus d'enllaços</h3>
+          <div>
+            <a href="#top">Tornar al menu</a> |
+            <a href="tasca3-exercici6.html">Tornar a la Taula A. Estructura</a> |
+            <a href="https://www.google.com" target="_blank" rel="noopener noreferrer">Google</a> |
+            <a href="https://calendar.google.com" target="_blank" rel="noopener noreferrer">Calendari</a>
+          </div>
+        </td>
+      </tr>
+
+      <!-- Fila 3: Inserirem un altre taula (rowspan="2") + Llistes ordenades + Llistes desordenades -->
+      <tr>
+        <td rowspan="2" class="altra-taula">
+          <h3>Inserirem un altre taula</h3>
+          <div class="subtitol-prova">Taula<br>Prova</div>
+          <table class="prova">
+            <tr>
+              <td>A</td>
+              <td rowspan="2">B</td>
+              <td>C</td>
+              <td>D</td>
+            </tr>
+            <tr>
+              <td rowspan="2">E</td>
+              <td rowspan="2" colspan="2">G</td>
+            </tr>
+            <tr>
+              <td>F</td>
+            </tr>
+            <tr>
+              <td>H</td>
+              <td>I</td>
+              <td colspan="2">J</td>
+            </tr>
+          </table>
+        </td>
+
+        <td class="llistes-ordenades">
+          <h3>Exemple de llistes ordenades</h3>
+          <ol>
+            <li>Aplicacions Web</li>
+            <li>Sistemes operatius en xarxa</li>
+            <li>Seguretat</li>
+            <li>Bases de dades</li>
+          </ol>
+        </td>
+
+        <td class="llistes-desordenades">
+          <h3>Exemple de llistes desordenades</h3>
+          <ul>
+            <li>Aplicacions Web</li>
+            <li>Sistemes operatius en xarxa</li>
+            <li>Seguretat</li>
+            <li>Bases de dades</li>
+          </ul>
+        </td>
+      </tr>
+
+      <!-- Fila 4: Imatge -->
+      <tr>
+        <td colspan="2" class="imatge">
+          <h3>Imatge</h3>
+          <img src="imatge.png" alt="Captura de pantalla o codi">
+        </td>
+      </tr>
+
+      <!-- Fila 5: Codi font -->
+      <tr>
+        <td colspan="3" class="codi-font">
+          <h3>Aquí hi anirà el codi font</h3>
+          <code>function comprovar(){ if (document.f1.nom.value==""){alert("Això no potser!"); return 0;} }</code>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <script>
+    function comprovar() {
+      if (document.f1.nom.value === "") {
+        alert("Això no potser!");
+        return false;
+      }
+      return true;
+    }
+  </script>
+
+</body>
+</html>
